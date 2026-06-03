@@ -1,0 +1,16 @@
+# Never commit WordPress core, config or secrets
+wp-config.php
+wp-admin/
+wp-includes/
+wp-content/uploads/
+*.env
+.env*
+*.sql
+*.pem
+*.key
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
