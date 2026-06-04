@@ -1,5 +1,13 @@
 # Custom WordPress / Astra Child Themes — Showcase
 
+<p>
+  <img src="https://img.shields.io/badge/WordPress-custom%20theme-21759B?style=flat-square&logo=wordpress&logoColor=white" />
+  <img src="https://img.shields.io/badge/WooCommerce-custom-96588A?style=flat-square&logo=woocommerce&logoColor=white" />
+  <img src="https://img.shields.io/badge/PHP-templates-777BB4?style=flat-square&logo=php&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS-design%20system-1572B6?style=flat-square&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/JS-animations-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+</p>
+
 Two production websites built as **custom Astra child themes** with hand-built design systems, custom page templates, bespoke WooCommerce layouts, and JS-driven animations. Frontend/WordPress engineering showcase by [Juan Perez](https://github.com/Juanllenato).
 
 > 🔐 Showcase only — this repo documents the engineering and design with illustrative snippets. Full theme source, WordPress core, and `wp-config` are **not** published.
